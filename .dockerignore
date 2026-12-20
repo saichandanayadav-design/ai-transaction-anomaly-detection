@@ -1,0 +1,13 @@
+*
+!requirements.txt
+!risk/
+!risk/*.py
+!dashboard.py
+!data/
+!data/*.csv
+!.streamlit/
+!.streamlit/config.toml
+**/__pycache__
+**/*.pyc
+**/.env*
+**/secrets.toml

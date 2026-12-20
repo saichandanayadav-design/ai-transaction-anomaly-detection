@@ -1,0 +1,53 @@
+{
+  "seed": 2907,
+  "sizes": {
+    "train": 6000,
+    "test": 2500,
+    "calibration": 2000
+  },
+  "positive_cases": 82,
+  "forest_cutoff": 97.5,
+  "risk_threshold": 75,
+  "forest": {
+    "precision": 0.8363636363636363,
+    "recall": 0.5609756097560976,
+    "f1": 0.6715328467153284,
+    "tn": 2409,
+    "fp": 9,
+    "fn": 36,
+    "tp": 46,
+    "alerts": 55
+  },
+  "hybrid": {
+    "precision": 0.7027027027027027,
+    "recall": 0.6341463414634146,
+    "f1": 0.6666666666666666,
+    "tn": 2396,
+    "fp": 22,
+    "fn": 30,
+    "tp": 52,
+    "alerts": 74
+  },
+  "by_scenario": {
+    "burst": {
+      "cases": 29,
+      "flagged": 13
+    },
+    "routine": {
+      "cases": 2418,
+      "flagged": 22
+    },
+    "spike": {
+      "cases": 31,
+      "flagged": 23
+    },
+    "subtle": {
+      "cases": 7,
+      "flagged": 1
+    },
+    "takeover": {
+      "cases": 15,
+      "flagged": 15
+    }
+  }
+}
