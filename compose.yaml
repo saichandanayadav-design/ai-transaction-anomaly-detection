@@ -39,5 +39,11 @@ services:
     ports:
       - "127.0.0.1:8502:8501"
     command: ["python","-m","streamlit","run","dashboard.py","--server.address=0.0.0.0","--server.port=8501","--server.headless=true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health',timeout=3).read()"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+      start_period: 5s
 volumes:
   db_data:
